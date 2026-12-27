@@ -15,3 +15,10 @@ A mobile and web system for tracking finishing-item expenses across 6 administra
 Expo · React Native · TypeScript · Google Sheets · Google Apps Script · Google Drive
 
 > Production code, credentials, and company data are private. This repository is a project showcase.
+
+## Screenshots
+
+![New expense — category](screenshots/01-new-expense-category.png)
+![New expense — dark mode](screenshots/02-new-expense-dark.png)
+![Expense values and invoice attachment](screenshots/03-expense-values.png)
+
